@@ -683,11 +683,11 @@ body:not(.ru) #contact-text {
 
 .hint-title {
   font-family: 'Montserrat', sans-serif;
-  font-size: 1.1em;
+  font-size: 1em;
   font-weight: 600;
   color: #fff;
-  letter-spacing: 1px;
   text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .hint-text {
@@ -702,22 +702,10 @@ body:not(.ru) #contact-text {
 .dot {
   font-style: normal;
   color: rgba(255, 255, 255, 0.4);
-  padding: 0 2px;
-}
-
-/* Русский заголовок — компактнее */
-body.ru .hint-title {
-  font-family: 'Marmelad', sans-serif;
-  font-size: 1.15em;
-  font-weight: 400;
+  padding: 0 6px;
 }
 
 /* Светлая тема */
-body.light .gallery-hint {
-  background: rgba(0, 0, 0, 0.03);
-  border-color: rgba(0, 0, 0, 0.08);
-}
-
 body.light .hint-title,
 body.light .hint-text {
   color: #1a1a1a;
