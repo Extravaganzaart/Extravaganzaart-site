@@ -682,17 +682,21 @@ body:not(.ru) #contact-text {
 }
 
 .hint-title {
-  font-family: 'Dancing Script', cursive;
-  font-size: 1.45em;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1em;
+  font-weight: 600;
   color: #fff;
-  letter-spacing: 0.5px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .hint-text {
-  font-family: 'Bradley Hand ITC', cursive;
-  font-size: 1.02em;
-  color: rgba(255, 255, 255, 0.8);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1em;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.85);
   line-height: 1.4;
+  letter-spacing: 0.3px;
 }
 
 .dot {
