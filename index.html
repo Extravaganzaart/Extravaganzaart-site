@@ -45,10 +45,11 @@
 </head>
 
 <body class="dark">
+
 <div class="banner">
   <img src="images/banner.jpg" alt="Banner" />
   <div class="inspiration-text">
-    <p>Inspiration is the echo of your inner fire </p>
+    <p>Inspiration is the echo of your inner fire</p>
   </div>
 </div>
 
@@ -61,26 +62,6 @@
   <a href="#contact" id="nav-contact-side">Contacts</a>
 </nav>
 
-<!-- Умная подсказка для галереи -->
-<div class="gallery-hint" id="galleryHint">
-  <!-- Английская версия -->
-  <div class="hint-content en">
-    <p class="hint-title">Explore each artwork:</p>
-    <ul>
-      <li>First click reveals the title</li>
-      <li>Second click opens full-size image</li>
-    </ul>
-  </div>
-  
-  <!-- Русская версия -->
-  <div class="hint-content ru" style="display: none;">
-    <p class="hint-title">Как смотреть галерею:</p>
-    <ul>
-      <li>Первый клик показывает название работы</li>
-      <li>Второй клик открывает изображение в полном размере</li>
-    </ul>
-  </div>
-</div>
 <nav class="main-nav">
   <a href="#gallery" id="nav-gallery">Gallery</a>
   <a href="#about" id="nav-about">About Me</a>
@@ -90,31 +71,44 @@
 
 <div class="header-text">
   <h1 id="site-title">Extravaganza Art</h1>
-  <p id="tagline">Art that speaks to the soul and transforms spaces </p>
+  <p id="tagline">Art that speaks to the soul and transforms spaces</p>
 </div>
 
 <div class="top-controls">
   <div class="control-btn" onclick="flipCanvas()" title="Flip Theme">
-  <span>🖌️</span>
-</div>
-
+    <span>🖌️</span>
+  </div>
   <div class="control-btn" onclick="toggleLanguage()" title="Switch Language">
     <span>🌐</span>
   </div>
 </div>
 
-  <section id="gallery">
-    <h2 id="gallery-title">Gallery</h2>
-<!-- Модальное окно -->
-<div id="modal" class="modal">
-  <div class="modal-wrapper">
-    <img class="modal-content" id="modal-img" />
-    <span class="close" onclick="closeModal()">&times;</span>
-  </div>
-</div>
-<div class="grid">
+<section id="gallery">
+  <h2 id="gallery-title">Gallery</h2>
 
-<div class="card" data-en="The Realm of Dreams" 
+  <!-- Подсказка одной строкой над галереей -->
+  <div class="gallery-hint" id="galleryHint">
+    <div class="hint-content en">
+      <span class="hint-title">Explore each artwork:</span>
+      <span class="hint-text">First click reveals the title <i class="dot">·</i> Second click opens full-size image</span>
+    </div>
+    <div class="hint-content ru" style="display: none;">
+      <span class="hint-title">Как смотреть галерею:</span>
+      <span class="hint-text">Первый клик показывает название <i class="dot">·</i> Второй клик открывает в полном размере</span>
+    </div>
+  </div>
+
+  <!-- Модальное окно -->
+  <div id="modal" class="modal">
+    <div class="modal-wrapper">
+      <img class="modal-content" id="modal-img" />
+      <span class="close" onclick="closeModal()">&times;</span>
+    </div>
+  </div>
+
+  <div class="grid">
+
+ <div class="card" data-en="The Realm of Dreams" 
                    data-ru="Царство сновидений">
     <img src="images/painting1.jpg" alt="Painting 1" />
     <div class="description">

@@ -650,93 +650,80 @@ body:not(.ru) #contact-text {
   margin-right: auto !important;
   text-align: center !important; /* Выравнивание текста по центру */
 }
-/* Подсказка-сайдбар (только десктоп) */
+/* Подсказка одной строкой над галереей (только десктоп) */
 .gallery-hint {
-  position: fixed;
-  top: 150px;
-  right: 30px;
-  width: 260px;
-  z-index: 90;
-  
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 16px;
-  padding: 20px 24px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-  
-  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 28px;
+  padding: 10px 18px;
+  text-align: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: opacity 0.45s ease, transform 0.45s ease, visibility 0.45s;
   opacity: 1;
   visibility: visible;
 }
 
-/* Анимация скрытия */
 .gallery-hint.hidden {
   opacity: 0;
   visibility: hidden;
-  transform: translateX(20px);
+  transform: translateY(-6px);
   pointer-events: none;
 }
 
-/* Базовая типографика */
+.hint-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 4px 14px;
+}
+
 .hint-title {
-  margin: 0 0 12px 0;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.45em;
   color: #fff;
-  text-align: center;
   letter-spacing: 0.5px;
 }
 
-.gallery-hint ul {
-  margin: 0;
-  padding-left: 20px;
-  list-style-type: disc;
-}
-
-.gallery-hint li {
+.hint-text {
   font-family: 'Bradley Hand ITC', cursive;
-  font-size: 0.95em;
-  line-height: 1.5;
-  color: rgba(255, 255, 255, 0.85);
-  margin-bottom: 8px;
-}
-body:not(.ru) .gallery-hint li {
-  font-size: 1.1em !important; 
+  font-size: 1.02em;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.4;
 }
 
-/* Настройки размеров по языкам */
-body:not(.ru) .hint-title {
-  font-family: 'Dancing Script', cursive;
-  font-size: 1.4em !important;
+.dot {
+  font-style: normal;
+  color: rgba(255, 255, 255, 0.4);
+  padding: 0 2px;
 }
 
+/* Русский заголовок — компактнее */
 body.ru .hint-title {
   font-family: 'Marmelad', sans-serif;
-  font-size: 1.05em !important;
+  font-size: 1.15em;
   font-weight: 400;
 }
 
 /* Светлая тема */
 body.light .gallery-hint {
-  background: rgba(0, 0, 0, 0.05);
-  border: 1px solid rgba(0, 0, 0, 0.1);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  background: rgba(0, 0, 0, 0.03);
+  border-color: rgba(0, 0, 0, 0.08);
 }
 
 body.light .hint-title,
-body.light .gallery-hint li {
-  color: #1a1a1a !important;
+body.light .hint-text {
+  color: #1a1a1a;
 }
 
-body.light .close-hint {
-  color: rgba(0, 0, 0, 0.5);
+body.light .dot {
+  color: rgba(0, 0, 0, 0.3);
 }
 
-body.light .close-hint:hover {
-  color: #000;
-}
-
-/* Скрытие на мобильных устройствах */
+/* На мобильных не показываем */
 @media (max-width: 900px) {
   .gallery-hint {
     display: none;
